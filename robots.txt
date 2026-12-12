@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hamzasrour201-rgb.github.io/feasikit/sitemap.xml
