@@ -4,6 +4,8 @@ Industry-specific 5-year financial models and free startup cost guides for small
 
 Website: https://hamzasrour201-rgb.github.io/feasikit/
 
+Arabic page: https://hamzasrour201-rgb.github.io/feasikit/ar/
+
 ## Financial model templates
 
 - [Coffee Shop financial model](https://hamzasrour201-rgb.github.io/feasikit/coffee-shop-financial-model/)

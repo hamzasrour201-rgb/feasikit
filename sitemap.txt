@@ -1,4 +1,5 @@
 https://hamzasrour201-rgb.github.io/feasikit/
+https://hamzasrour201-rgb.github.io/feasikit/ar/
 https://hamzasrour201-rgb.github.io/feasikit/coffee-shop-financial-model/
 https://hamzasrour201-rgb.github.io/feasikit/restaurant-financial-model/
 https://hamzasrour201-rgb.github.io/feasikit/gym-financial-model/
