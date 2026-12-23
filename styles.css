@@ -73,6 +73,7 @@ h3{font-size:20px;line-height:1.3;font-weight:640;font-stretch:105%}
 .book .bar{display:flex;align-items:center;gap:12px;padding:11px 18px;border-bottom:1px solid var(--rule);font-size:15px;color:var(--ink2);direction:ltr}
 .book .pane{height:min(660px,72vh);overflow:auto;direction:ltr;background:#fff}.book .pane img{width:100%;max-width:1200px;margin-inline:auto}
 .book .pane[hidden]{display:none}
+[dir=rtl] .book .pane{direction:rtl}
 .tabs{display:flex;overflow-x:auto;background:#e9ecf3;direction:ltr;padding:0 10px}
 .tabs button{flex:none;border:0;background:none;font:600 15.5px/1.3 var(--text);padding:14px 20px;color:#3d465c;cursor:pointer;border-inline-end:1px solid #cfd5e2}
 .tabs button[aria-selected=true]{background:#fff;color:var(--good);box-shadow:inset 0 -3px var(--good)}
