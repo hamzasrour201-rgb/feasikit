@@ -1,4 +1,6 @@
 https://hamzasrour201-rgb.github.io/feasikit/
+https://hamzasrour201-rgb.github.io/feasikit/financial-projections-template/
+https://hamzasrour201-rgb.github.io/feasikit/startup-costs-by-business-type/
 https://hamzasrour201-rgb.github.io/feasikit/coffee-shop-financial-model/
 https://hamzasrour201-rgb.github.io/feasikit/restaurant-financial-model/
 https://hamzasrour201-rgb.github.io/feasikit/gym-financial-model/
@@ -72,6 +74,8 @@ https://hamzasrour201-rgb.github.io/feasikit/landscaping-business-profit-and-los
 https://hamzasrour201-rgb.github.io/feasikit/auto-repair-shop-profit-and-loss-template/
 https://hamzasrour201-rgb.github.io/feasikit/yoga-studio-profit-and-loss-template/
 https://hamzasrour201-rgb.github.io/feasikit/ar/
+https://hamzasrour201-rgb.github.io/feasikit/ar/financial-projections-template/
+https://hamzasrour201-rgb.github.io/feasikit/ar/startup-costs-by-business-type/
 https://hamzasrour201-rgb.github.io/feasikit/ar/coffee-shop-financial-model/
 https://hamzasrour201-rgb.github.io/feasikit/ar/restaurant-financial-model/
 https://hamzasrour201-rgb.github.io/feasikit/ar/gym-financial-model/
