@@ -119,7 +119,7 @@ details.q[open] summary:after{transform:rotate(225deg);top:32px}details.q p{colo
 table{width:100%;border-collapse:collapse;font-size:16.5px;line-height:1.45}th{text-align:start;font-weight:600;color:var(--ink2);font-size:15px;padding:10px 14px 10px 0;padding-inline:0 14px;border-bottom:2px solid var(--ink);vertical-align:bottom}
 td{padding:12px 0;padding-inline:0 14px;border-bottom:1px solid var(--rule);vertical-align:top}td:first-child{font-weight:500}
 .n{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap;padding-inline:14px 0}td.n{font-family:"Archivo",Arial,sans-serif}td.n bdi{direction:ltr}.neg{color:var(--bad)}
-tr.tot td{font-weight:680;border-bottom:2px solid var(--ink)}td.mut{color:var(--ink2);font-weight:400}
+tr.tot td{font-weight:680;border-bottom:2px solid var(--ink)}tr.sub td{padding-top:30px;color:var(--blue);font-weight:640}td.mut{color:var(--ink2);font-weight:400}
 .sec h3.t{margin:0 0 -12px}
 .shr{display:inline-block;height:8px;background:var(--blue);border-radius:1px;vertical-align:middle;margin-inline-end:10px}
 .calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);margin-top:36px;background:#fff;border:1px solid var(--ink)}
