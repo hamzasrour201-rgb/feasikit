@@ -1,6 +1,6 @@
 # FeasiKit
 
-> Excel financial models and free first-year templates for 24 types of small business, in English and Arabic. Full five-year models cost $39 each and include an editable business plan in Word; the templates, business plan PDFs, cost guides and browser calculators are free.
+> Excel financial models and free first-year templates for 24 types of small business, in English and Arabic. Full five-year models cost $39 each (English and Arabic files) and include an editable business plan in Word; the Arabic edition alone (دراسة جدوى Word وExcel بالعربية) costs $19; the templates, business plan PDFs, cost guides and browser calculators are free.
 
 All amounts are worked examples in US dollars, not industry averages. Each full model covers 60 months: profit and loss, cash flow, balance sheet, break-even, payback, loan and three scenarios, with no macros and no locked cells. 14-day refund.
 
